@@ -1,0 +1,54 @@
+{
+  "name": "dsh-composer-comfort",
+  "version": "1.0.0",
+  "description": "Composer comfort: single-row controls, drag-to-resize four-line input (double-click to reset), and Alt+Enter newline.",
+  "license": "MIT",
+  "author": "lky5246",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lky5246/dsh-composer-comfort.git"
+  },
+  "homepage": "https://github.com/lky5246/dsh-composer-comfort#readme",
+  "bugs": {
+    "url": "https://github.com/lky5246/dsh-composer-comfort/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "composer",
+    "ui",
+    "resize",
+    "alt-enter"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
