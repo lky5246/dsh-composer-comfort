@@ -1,7 +1,9 @@
 # Composer Comfort / 输入框舒适化
 
-An opt-in client enhancement for DeepSeek Harness. Tested on DSH `0.3.0-rc.5`.
+An opt-in client enhancement for DeepSeek Harness. Version `1.1.0` supports DSH `0.4.x` (`engines.dsh: ^0.4.0-rc.2`) and is tested on DSH `0.4.0-rc.2`.
 Enable **Composer Comfort（输入框舒适化）** from the plugin marketplace (or install this repository with DSH's plugin command), then reload DSH if needed.
+
+> Upgrading from DSH 0.3.x? Version `1.1.0` targets DSH 0.4.x. DSH 0.3.x users should stay on `v1.0.0`.
 
 主要功能：
 

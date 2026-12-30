@@ -1,6 +1,6 @@
 {
   "name": "dsh-composer-comfort",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Composer comfort: single-row controls, drag-to-resize four-line input (double-click to reset), and Alt+Enter newline.",
   "license": "MIT",
   "author": "lky5246",
@@ -37,7 +37,7 @@
     "LICENSE"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.5"
+    "dsh": "^0.4.0-rc.2"
   },
   "dsh": {
     "bundle": {
